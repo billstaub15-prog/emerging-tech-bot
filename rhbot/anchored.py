@@ -23,6 +23,7 @@ class AnchoredParams:
     slippage: float = 0.0005
     min_avg_volume: float = 2_000_000
     cash_rate: float = 0.0           # interest on idle cash (0 = conservative)
+    rebalance: str = "weekly"        # "weekly" or "daily"
 
 
 @dataclass
@@ -59,6 +60,8 @@ def target_weights(prices, p: AnchoredParams, regime_ticker="QQQ"):
     idx = close.index
     iso = idx.isocalendar()
     week_ends = pd.Series(idx, index=idx).groupby([iso.year, iso.week]).max().sort_values()
+    if p.rebalance == "daily":
+        week_ends = pd.Series(idx, index=idx)
 
     rows, risk_on = {}, True
     for d in week_ends:
