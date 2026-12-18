@@ -29,3 +29,17 @@ python run_backtest.py          # downloads daily prices with yfinance, caches t
 - The universe is today's list of emerging-tech names, so it is biased toward winners (survivorship bias).
 - Earnings dates are not modeled; live trading will close options before earnings.
 - Option exits are checked at each close and filled the next open.
+
+## Paper trading (QQQ-anchored, no options)
+
+`paper_trade.py` rebalances an **Alpaca paper account** weekly to the revision 3 targets. The broker URL is
+hard-coded to Alpaca's paper endpoint, so it cannot place real trades.
+
+Setup:
+1. Create a free account at alpaca.markets, open the Paper account, and generate API keys.
+2. In this GitHub repo: Settings > Secrets and variables > Actions > New repository secret. Add
+   `ALPACA_API_KEY_ID` and `ALPACA_API_SECRET_KEY`. Never paste keys into code or chat.
+3. Actions tab > "Weekly paper trade" > Run workflow (leave "execute" off) for a dry run.
+
+The schedule then runs every Monday at 13:15 UTC and places paper orders that fill at the open.
+Each run's targets and orders are saved as a downloadable artifact on the run page.

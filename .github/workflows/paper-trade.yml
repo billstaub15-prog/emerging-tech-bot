@@ -1,0 +1,39 @@
+name: Weekly paper trade
+
+on:
+  schedule:
+    - cron: "15 13 * * 1"   # Mondays 13:15 UTC = 8:15 AM ET (9:15 in summer), before the open
+  workflow_dispatch:
+    inputs:
+      execute:
+        description: "Place orders on the Alpaca PAPER account (otherwise dry run)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  rebalance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Rebalance on Alpaca paper
+        env:
+          ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+          ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.execute }}" = "true" ]; then
+            python paper_trade.py --execute | tee run.json
+          else
+            python paper_trade.py | tee run.json
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper-run-${{ github.run_id }}
+          path: run.json
