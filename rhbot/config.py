@@ -13,6 +13,16 @@ UNIVERSE = [
     # Space
     "RKLB", "ASTS",
 ]
+
+# Emerging-tech names that were popular at some point since 2017 and later faded.
+# Added to cut hindsight bias: the original list only holds names we now know did well.
+# Still missing: names that were delisted or went bankrupt (no price history available).
+FADED = [
+    "SPCE", "PLUG", "FSLY", "ZM", "PTON", "U", "AI", "PATH", "LCID", "NIO",
+    "DOCU", "TWLO", "ENPH", "SEDG", "CRSP", "BB", "OKTA", "TDOC", "QS", "CHPT",
+    "BLNK", "XYZ", "SNAP", "PINS", "UPST", "AFRM", "BIDU",
+]
+WIDE_UNIVERSE = UNIVERSE + FADED
 REGIME_TICKER = "QQQ"
 
 
@@ -31,8 +41,20 @@ class Params:
     pullback_min: float = -0.08       # 5-day return between -8% ...
     pullback_max: float = -0.03       # ... and -3%
 
+    # Downturns and sizing
+    regime_exit: bool = False         # sell all shares when QQQ is below its 200-day average
+    sizing: str = "equal"             # "equal" or "inverse_vol"
+    base_weight: float = 0.12         # inverse_vol: weight of a stock at ref_vol
+    ref_vol: float = 0.40
+
     # Options
+    enable_calls: bool = True
+    enable_puts: bool = True
+    call_require_pullback: bool = True
+    call_exit_on_rule: bool = False   # also close a call when its stock leaves the core list
     option_dte: int = 52              # calendar days at entry (45 to 60 window)
+    call_dte: int = 52
+    call_exit_dte: int = 21
     call_delta: float = 0.60
     put_delta: float = -0.50
     take_profit: float = 1.00         # +100% premium

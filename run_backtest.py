@@ -23,10 +23,10 @@ def fmt(d):
     return {k: (f"{v:.1%}" if k != "sharpe" else f"{v:.2f}") for k, v in d.items()}
 
 
-def main(prices=None, out_dir=OUT):
-    p = Params()
+def main(prices=None, out_dir=OUT, p=None, universe=UNIVERSE, refresh=False, title="Backtest report"):
+    p = p or Params()
     if prices is None:
-        prices = load_prices(UNIVERSE + [REGIME_TICKER], refresh=ARGS.refresh)
+        prices = load_prices(universe + [REGIME_TICKER], refresh=refresh)
     res = run_backtest(prices, p)
     bench = prices["close"][REGIME_TICKER].loc[res.equity.index]
     bench = bench / bench.iloc[0] * p.start_cash
@@ -63,7 +63,7 @@ def main(prices=None, out_dir=OUT):
     t.to_csv(out_dir / "trades.csv", index=False)
     res.blocked.to_csv(out_dir / "blocked_orders.csv", index=False)
 
-    md = ["# Backtest report", "",
+    md = [f"# {title}", "",
           f"Start capital ${p.start_cash:,.0f}. Data {res.equity.index[0].date()} to {res.equity.index[-1].date()}. "
           "Option prices are Black-Scholes estimates (realized volatility x "
           f"{p.iv_markup}), not real quotes.", "",
@@ -85,5 +85,4 @@ def main(prices=None, out_dir=OUT):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh", action="store_true", help="re-download prices")
-    ARGS = ap.parse_args()
-    main()
+    main(refresh=ap.parse_args().refresh)

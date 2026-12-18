@@ -1,0 +1,581 @@
+date,name,leg,reason
+2018-01-08,XYZ,call,account too small for one contract
+2018-01-08,MU,call,account too small for one contract
+2018-01-16,XYZ,call,account too small for one contract
+2018-01-16,BB,call,account too small for one contract
+2018-01-22,XYZ,call,account too small for one contract
+2018-01-29,XYZ,call,account too small for one contract
+2018-02-05,XYZ,call,account too small for one contract
+2018-02-12,SNAP,call,account too small for one contract
+2018-02-20,XYZ,call,account too small for one contract
+2018-02-20,SNAP,call,account too small for one contract
+2018-02-26,XYZ,call,account too small for one contract
+2018-02-26,MU,call,account too small for one contract
+2018-03-05,XYZ,call,account too small for one contract
+2018-03-05,MU,call,account too small for one contract
+2018-03-12,BB,shares,minimum cash
+2018-03-12,XYZ,call,account too small for one contract
+2018-03-12,MU,call,account too small for one contract
+2018-03-19,BB,shares,minimum cash
+2018-03-19,ENPH,call,minimum cash
+2018-03-19,XYZ,call,account too small for one contract
+2018-03-26,XYZ,call,account too small for one contract
+2018-04-02,XYZ,call,account too small for one contract
+2018-04-09,OKTA,call,account too small for one contract
+2018-04-16,OKTA,call,account too small for one contract
+2018-04-16,MU,call,account too small for one contract
+2018-04-23,XYZ,call,account too small for one contract
+2018-04-23,ISRG,call,account too small for one contract
+2018-04-30,ISRG,call,account too small for one contract
+2018-04-30,BIDU,call,account too small for one contract
+2018-05-07,ISRG,call,account too small for one contract
+2018-05-14,XYZ,shares,minimum cash
+2018-05-14,TWLO,call,account too small for one contract
+2018-05-14,XYZ,call,account too small for one contract
+2018-05-21,TWLO,call,account too small for one contract
+2018-05-29,AMD,shares,minimum cash
+2018-05-29,TWLO,call,account too small for one contract
+2018-06-04,TWLO,call,account too small for one contract
+2018-06-11,TWLO,call,account too small for one contract
+2018-06-18,CRSP,call,account too small for one contract
+2018-06-25,CRSP,call,account too small for one contract
+2018-07-02,TWLO,call,account too small for one contract
+2018-07-09,TWLO,call,account too small for one contract
+2018-07-16,TWLO,call,account too small for one contract
+2018-07-23,XYZ,call,account too small for one contract
+2018-07-30,XYZ,call,account too small for one contract
+2018-07-30,AMD,call,account too small for one contract
+2018-08-06,XYZ,call,account too small for one contract
+2018-08-06,AMD,call,account too small for one contract
+2018-08-13,TWLO,call,account too small for one contract
+2018-08-13,XYZ,call,account too small for one contract
+2018-08-20,TWLO,call,account too small for one contract
+2018-08-20,AMD,call,account too small for one contract
+2018-08-27,TWLO,call,account too small for one contract
+2018-08-27,AMD,call,account too small for one contract
+2018-09-04,AMD,call,account too small for one contract
+2018-09-04,TWLO,call,account too small for one contract
+2018-09-10,AMD,call,account too small for one contract
+2018-09-10,TWLO,call,account too small for one contract
+2018-09-17,AMD,call,account too small for one contract
+2018-09-17,TWLO,call,account too small for one contract
+2018-09-24,SMCI,shares,minimum cash
+2018-09-24,AMD,call,account too small for one contract
+2018-09-24,TWLO,call,account too small for one contract
+2018-10-01,AMD,call,account too small for one contract
+2018-10-01,TWLO,call,account too small for one contract
+2018-10-08,AVGO,shares,weekly loss stop
+2018-10-08,AMD,call,weekly loss stop
+2018-10-08,XYZ,call,weekly loss stop
+2018-10-15,AVGO,shares,weekly loss stop
+2018-10-15,AMD,call,weekly loss stop
+2018-10-15,AVGO,call,weekly loss stop
+2019-02-19,TWLO,call,account too small for one contract
+2019-02-25,TWLO,call,account too small for one contract
+2019-03-04,TWLO,call,account too small for one contract
+2019-03-18,TWLO,call,account too small for one contract
+2019-03-25,TWLO,call,account too small for one contract
+2019-04-01,TWLO,call,account too small for one contract
+2019-04-08,TWLO,call,account too small for one contract
+2019-04-15,TWLO,call,account too small for one contract
+2019-04-22,TWLO,call,account too small for one contract
+2019-04-29,TWLO,call,account too small for one contract
+2019-04-29,OKTA,call,account too small for one contract
+2019-05-06,ENPH,call,account too small for one contract
+2019-05-06,SHOP,call,account too small for one contract
+2019-05-13,ENPH,call,account too small for one contract
+2019-05-13,TWLO,call,account too small for one contract
+2019-05-20,ENPH,call,account too small for one contract
+2019-05-20,OKTA,call,account too small for one contract
+2019-05-28,ENPH,call,account too small for one contract
+2019-05-28,SHOP,call,account too small for one contract
+2019-06-03,OKTA,call,account too small for one contract
+2019-08-05,ENPH,call,account too small for one contract
+2019-08-12,ENPH,call,account too small for one contract
+2019-08-12,SHOP,call,account too small for one contract
+2019-08-19,ENPH,call,account too small for one contract
+2019-08-19,SHOP,call,account too small for one contract
+2019-08-26,ENPH,call,account too small for one contract
+2019-08-26,SHOP,call,account too small for one contract
+2019-09-03,ENPH,call,account too small for one contract
+2019-09-03,SHOP,call,account too small for one contract
+2019-09-09,SHOP,call,account too small for one contract
+2019-09-16,MU,call,account too small for one contract
+2019-09-23,ENPH,call,account too small for one contract
+2019-09-30,DOCU,call,account too small for one contract
+2019-09-30,TSM,call,account too small for one contract
+2019-10-07,TSM,call,account too small for one contract
+2019-10-07,DOCU,call,account too small for one contract
+2019-10-14,TSM,call,account too small for one contract
+2019-10-14,DOCU,call,account too small for one contract
+2019-10-21,AMD,shares,minimum cash
+2019-10-21,DOCU,call,account too small for one contract
+2019-10-28,AMD,shares,minimum cash
+2019-10-28,TSLA,call,account too small for one contract
+2019-11-04,AMD,shares,minimum cash
+2019-11-04,MU,shares,minimum cash
+2019-11-04,AMD,call,account too small for one contract
+2019-11-11,AMD,shares,minimum cash
+2019-11-11,MU,shares,minimum cash
+2019-11-11,TSLA,call,account too small for one contract
+2019-11-18,AMD,shares,minimum cash
+2019-11-18,MU,shares,minimum cash
+2019-11-18,TSLA,call,account too small for one contract
+2019-11-25,AMD,shares,minimum cash
+2019-11-25,SNAP,shares,minimum cash
+2019-11-25,TSLA,call,minimum cash
+2019-11-25,NVDA,call,minimum cash
+2019-12-02,MU,shares,minimum cash
+2019-12-02,TSLA,call,minimum cash
+2019-12-02,NVDA,call,minimum cash
+2019-12-09,DOCU,call,account too small for one contract
+2019-12-16,MU,shares,minimum cash
+2019-12-16,AMD,shares,minimum cash
+2019-12-23,MU,shares,minimum cash
+2019-12-23,AMD,shares,minimum cash
+2019-12-23,MU,call,account too small for one contract
+2019-12-30,AMD,shares,minimum cash
+2020-01-06,AMD,shares,minimum cash
+2020-02-10,TSLA,call,account too small for one contract
+2020-02-18,TSLA,call,account too small for one contract
+2020-02-24,TSLA,call,account too small for one contract
+2020-03-02,TDOC,shares,weekly loss stop
+2020-03-02,TSLA,call,weekly loss stop
+2020-03-02,TDOC,call,weekly loss stop
+2020-03-09,TSLA,call,account too small for one contract
+2020-03-09,TDOC,call,account too small for one contract
+2020-04-13,TDOC,call,account too small for one contract
+2020-04-13,ZM,call,account too small for one contract
+2020-04-20,TSLA,call,account too small for one contract
+2020-04-20,TDOC,call,account too small for one contract
+2020-04-27,TDOC,call,account too small for one contract
+2020-04-27,TSLA,call,account too small for one contract
+2020-05-04,TDOC,call,account too small for one contract
+2020-05-04,ENPH,call,account too small for one contract
+2020-05-11,ENPH,call,account too small for one contract
+2020-05-11,TSLA,call,account too small for one contract
+2020-05-18,ENPH,call,account too small for one contract
+2020-05-18,ZM,call,account too small for one contract
+2020-05-26,ENPH,call,account too small for one contract
+2020-05-26,SHOP,call,account too small for one contract
+2020-06-01,ENPH,call,account too small for one contract
+2020-06-01,TSLA,call,account too small for one contract
+2020-06-08,ZM,call,account too small for one contract
+2020-06-08,TSLA,call,account too small for one contract
+2020-06-15,ZM,call,account too small for one contract
+2020-06-22,ZM,call,account too small for one contract
+2020-06-22,FSLY,call,account too small for one contract
+2020-06-29,FSLY,call,account too small for one contract
+2020-06-29,ZM,call,account too small for one contract
+2020-07-06,FSLY,call,account too small for one contract
+2020-07-06,ZM,call,account too small for one contract
+2020-07-13,FSLY,call,account too small for one contract
+2020-07-20,ZM,call,weekly loss stop
+2020-07-20,FSLY,call,weekly loss stop
+2020-07-27,ZM,call,account too small for one contract
+2020-07-27,FSLY,call,account too small for one contract
+2020-08-03,FSLY,call,account too small for one contract
+2020-08-03,ZM,call,account too small for one contract
+2020-08-10,FSLY,call,account too small for one contract
+2020-08-24,FSLY,call,account too small for one contract
+2020-08-31,FSLY,call,account too small for one contract
+2020-09-08,PTON,call,account too small for one contract
+2020-09-14,PTON,call,account too small for one contract
+2020-09-21,TSLA,call,account too small for one contract
+2020-09-28,FSLY,call,account too small for one contract
+2020-10-05,FSLY,call,account too small for one contract
+2020-10-12,FSLY,call,account too small for one contract
+2020-10-19,PTON,call,account too small for one contract
+2020-10-26,PTON,call,account too small for one contract
+2020-11-02,PTON,call,account too small for one contract
+2020-12-07,NET,shares,weekly loss stop
+2020-12-07,NIO,call,weekly loss stop
+2020-12-07,PLUG,call,weekly loss stop
+2020-12-21,NIO,call,account too small for one contract
+2020-12-28,NIO,call,account too small for one contract
+2021-01-04,NIO,call,account too small for one contract
+2021-01-11,PLUG,call,account too small for one contract
+2021-01-11,NIO,call,account too small for one contract
+2021-01-19,PLUG,call,account too small for one contract
+2021-01-19,NIO,call,account too small for one contract
+2021-01-25,PLUG,call,account too small for one contract
+2021-01-25,NIO,call,account too small for one contract
+2021-02-01,PLUG,call,weekly loss stop
+2021-02-01,NIO,call,weekly loss stop
+2021-02-08,PLUG,call,account too small for one contract
+2021-02-16,PLUG,call,account too small for one contract
+2021-02-22,BIDU,shares,weekly loss stop
+2021-02-22,PLUG,call,weekly loss stop
+2021-02-22,NIO,call,weekly loss stop
+2021-03-01,PINS,shares,drawdown limit hit
+2021-03-01,BIDU,shares,drawdown limit hit
+2021-03-01,MU,shares,drawdown limit hit
+2021-03-01,TSM,shares,drawdown limit hit
+2021-03-01,SNAP,call,drawdown limit hit
+2021-03-01,PINS,call,drawdown limit hit
+2021-03-08,BIDU,shares,drawdown pause
+2021-03-08,MU,shares,drawdown pause
+2021-03-08,SMCI,shares,drawdown pause
+2021-03-08,SNAP,call,drawdown pause
+2021-03-08,BIDU,call,drawdown pause
+2021-03-15,QS,shares,drawdown pause
+2021-03-15,BB,shares,drawdown pause
+2021-03-15,BIDU,shares,drawdown pause
+2021-03-15,MU,shares,drawdown pause
+2021-03-15,QS,call,drawdown pause
+2021-03-15,SNAP,call,drawdown pause
+2021-03-22,QS,shares,drawdown pause
+2021-03-22,MU,shares,drawdown pause
+2021-03-22,SMCI,shares,drawdown pause
+2021-03-22,AVGO,shares,drawdown pause
+2021-03-22,QS,call,drawdown pause
+2021-03-22,MU,call,drawdown pause
+2021-03-29,MU,call,account too small for one contract
+2021-04-05,MU,call,account too small for one contract
+2021-04-05,PINS,call,account too small for one contract
+2021-04-12,SNAP,call,account too small for one contract
+2021-04-12,PINS,call,account too small for one contract
+2021-04-19,SNAP,call,account too small for one contract
+2021-04-19,MU,call,account too small for one contract
+2021-04-26,TSLA,call,account too small for one contract
+2021-04-26,SNAP,call,account too small for one contract
+2021-05-03,TSLA,call,account too small for one contract
+2021-05-24,SHOP,call,account too small for one contract
+2021-06-21,SHOP,shares,minimum cash
+2021-06-21,UPST,call,account too small for one contract
+2021-06-28,SHOP,shares,minimum cash
+2021-07-06,SPCE,call,account too small for one contract
+2021-07-12,SPCE,call,account too small for one contract
+2021-07-19,DOCU,shares,weekly loss stop
+2021-07-19,CRWD,shares,weekly loss stop
+2021-07-19,NVDA,call,weekly loss stop
+2021-07-19,NET,call,weekly loss stop
+2021-07-26,SNAP,call,account too small for one contract
+2021-08-02,NET,call,account too small for one contract
+2021-08-09,UPST,call,account too small for one contract
+2021-08-16,UPST,call,account too small for one contract
+2021-08-16,NET,call,account too small for one contract
+2021-08-23,UPST,call,account too small for one contract
+2021-08-23,NET,call,account too small for one contract
+2021-08-30,UPST,call,account too small for one contract
+2021-09-07,DOCU,shares,minimum cash
+2021-09-07,UPST,call,account too small for one contract
+2021-09-07,NET,call,account too small for one contract
+2021-09-13,UPST,call,account too small for one contract
+2021-09-20,UPST,call,account too small for one contract
+2021-09-20,NET,call,account too small for one contract
+2021-09-27,UPST,call,account too small for one contract
+2021-09-27,NET,call,account too small for one contract
+2021-10-04,RKLB,shares,weekly loss stop
+2021-10-04,SNOW,shares,weekly loss stop
+2021-10-04,UPST,call,weekly loss stop
+2021-10-04,AFRM,call,weekly loss stop
+2021-10-11,UPST,call,account too small for one contract
+2021-10-11,AFRM,call,account too small for one contract
+2021-10-18,UPST,call,account too small for one contract
+2021-10-18,NET,call,account too small for one contract
+2021-10-25,UPST,call,account too small for one contract
+2021-10-25,NET,call,account too small for one contract
+2021-11-01,UPST,call,account too small for one contract
+2021-11-01,AFRM,call,account too small for one contract
+2021-11-08,UPST,call,account too small for one contract
+2021-11-08,AFRM,call,account too small for one contract
+2021-11-15,AFRM,call,account too small for one contract
+2021-11-15,NET,call,account too small for one contract
+2021-11-22,LCID,call,account too small for one contract
+2021-11-29,LCID,call,account too small for one contract
+2021-11-29,NET,call,account too small for one contract
+2021-12-06,TSLA,shares,weekly loss stop
+2021-12-06,IONQ,call,weekly loss stop
+2021-12-06,LCID,call,weekly loss stop
+2021-12-13,AMD,call,account too small for one contract
+2021-12-20,AVGO,shares,drawdown limit hit
+2021-12-20,SMCI,shares,drawdown limit hit
+2021-12-20,MU,shares,drawdown limit hit
+2021-12-20,LCID,call,drawdown limit hit
+2021-12-20,AMD,call,drawdown limit hit
+2021-12-27,TSLA,shares,drawdown pause
+2021-12-27,NVDA,shares,drawdown pause
+2021-12-27,AVGO,shares,drawdown pause
+2021-12-27,SMCI,shares,drawdown pause
+2021-12-27,AMD,call,drawdown pause
+2021-12-27,TSLA,call,drawdown pause
+2022-01-03,AVGO,shares,drawdown pause
+2022-01-03,NVDA,shares,drawdown pause
+2022-01-03,SMCI,shares,drawdown pause
+2022-01-03,MU,shares,drawdown pause
+2022-01-03,AMD,call,drawdown pause
+2022-01-03,AVGO,call,drawdown pause
+2022-01-10,SMCI,shares,drawdown pause
+2022-01-10,AVGO,shares,drawdown pause
+2022-01-10,MU,shares,drawdown pause
+2022-01-10,TSM,shares,drawdown pause
+2022-01-10,BIDU,shares,drawdown pause
+2022-01-10,SMCI,call,drawdown pause
+2022-01-10,AVGO,call,drawdown pause
+2022-01-18,MU,call,account too small for one contract
+2023-01-30,SHOP,call,account too small for one contract
+2023-02-13,SHOP,call,account too small for one contract
+2023-04-03,AI,call,total premium limit
+2023-04-10,AMD,shares,weekly loss stop
+2023-04-10,AVGO,shares,weekly loss stop
+2023-04-10,NVDA,call,weekly loss stop
+2023-04-10,FSLY,call,weekly loss stop
+2023-05-15,U,shares,minimum cash
+2023-05-22,OKTA,shares,minimum cash
+2023-05-30,AI,call,total premium limit
+2023-06-05,AI,call,total premium limit
+2023-06-12,AI,call,total premium limit
+2023-06-20,SOUN,call,total premium limit
+2023-06-26,SOUN,call,weekly loss stop
+2023-06-26,AI,call,weekly loss stop
+2023-07-03,IONQ,call,total premium limit
+2023-08-14,FSLY,shares,drawdown limit hit
+2023-08-14,RKLB,shares,drawdown limit hit
+2023-08-14,NIO,shares,drawdown limit hit
+2023-08-14,IONQ,call,drawdown limit hit
+2023-08-14,RGTI,call,drawdown limit hit
+2023-08-21,FSLY,shares,drawdown pause
+2023-08-21,RGTI,call,drawdown pause
+2023-08-21,FSLY,call,drawdown pause
+2023-08-28,IONQ,shares,drawdown pause
+2023-08-28,NVDA,shares,drawdown pause
+2023-08-28,FSLY,shares,drawdown pause
+2023-08-28,BB,shares,drawdown pause
+2023-08-28,AFRM,shares,drawdown pause
+2023-08-28,IONQ,call,drawdown pause
+2023-08-28,NVDA,call,drawdown pause
+2023-09-05,IONQ,shares,drawdown pause
+2023-09-05,SMCI,shares,drawdown pause
+2023-09-05,NVDA,shares,drawdown pause
+2023-09-05,FSLY,shares,drawdown pause
+2023-09-05,AFRM,shares,drawdown pause
+2023-09-05,IONQ,call,drawdown pause
+2023-09-05,SMCI,call,drawdown pause
+2023-09-25,CRWD,shares,weekly loss stop
+2023-09-25,MU,shares,weekly loss stop
+2023-09-25,OKTA,shares,weekly loss stop
+2023-09-25,AFRM,call,weekly loss stop
+2023-09-25,BB,call,weekly loss stop
+2023-10-16,AVGO,shares,minimum cash
+2023-10-23,AVGO,shares,drawdown limit hit
+2023-10-23,TSM,shares,drawdown limit hit
+2023-10-23,SNAP,shares,drawdown limit hit
+2023-10-23,PLTR,call,drawdown limit hit
+2023-10-23,AVGO,call,drawdown limit hit
+2023-10-30,SNAP,shares,drawdown pause
+2023-10-30,CRWD,call,drawdown pause
+2023-10-30,SNAP,call,drawdown pause
+2023-11-06,PLTR,shares,drawdown pause
+2023-11-06,UPST,shares,drawdown pause
+2023-11-06,AFRM,shares,drawdown pause
+2023-11-06,NVDA,shares,drawdown pause
+2023-11-06,PLTR,call,drawdown pause
+2023-11-06,UPST,call,drawdown pause
+2023-11-13,PLTR,shares,drawdown pause
+2023-11-13,SMCI,shares,drawdown pause
+2023-11-13,AFRM,shares,drawdown pause
+2023-11-13,NVDA,shares,drawdown pause
+2023-11-13,AVGO,shares,drawdown pause
+2023-11-13,PLTR,call,drawdown pause
+2023-11-13,SMCI,call,drawdown pause
+2024-01-02,MU,shares,minimum cash
+2024-01-16,AMD,shares,minimum cash
+2024-01-22,AVGO,shares,minimum cash
+2024-02-05,SMCI,call,account too small for one contract
+2024-02-12,SMCI,call,account too small for one contract
+2024-02-20,SMCI,call,account too small for one contract
+2024-02-26,AMD,shares,minimum cash
+2024-02-26,SMCI,call,account too small for one contract
+2024-03-04,SMCI,call,account too small for one contract
+2024-03-04,SOUN,call,minimum cash
+2024-03-11,SMCI,call,account too small for one contract
+2024-03-18,SMCI,call,account too small for one contract
+2024-03-25,SMCI,call,account too small for one contract
+2024-04-01,SMCI,call,account too small for one contract
+2024-04-08,SMCI,call,account too small for one contract
+2024-04-15,ARM,call,account too small for one contract
+2024-04-22,MU,call,drawdown limit hit
+2024-04-29,NVDA,shares,drawdown pause
+2024-04-29,AVGO,shares,drawdown pause
+2024-04-29,TSM,shares,drawdown pause
+2024-04-29,SNAP,shares,drawdown pause
+2024-04-29,NVDA,call,drawdown pause
+2024-04-29,MU,call,drawdown pause
+2024-05-06,NVDA,shares,drawdown pause
+2024-05-06,AFRM,shares,drawdown pause
+2024-05-06,SNAP,shares,drawdown pause
+2024-05-06,TSM,shares,drawdown pause
+2024-05-06,NVDA,call,drawdown pause
+2024-05-06,AFRM,call,drawdown pause
+2024-05-13,NVDA,shares,drawdown pause
+2024-05-13,CRWD,shares,drawdown pause
+2024-05-13,TSM,shares,drawdown pause
+2024-05-13,AVGO,shares,drawdown pause
+2024-05-13,NVDA,call,drawdown pause
+2024-05-13,MU,call,drawdown pause
+2024-05-20,NVDA,call,account too small for one contract
+2024-05-28,NVDA,call,account too small for one contract
+2024-05-28,MU,call,account too small for one contract
+2024-06-03,NVDA,call,account too small for one contract
+2024-06-10,NVDA,call,account too small for one contract
+2024-06-10,ARM,call,account too small for one contract
+2024-06-17,SMCI,call,account too small for one contract
+2024-06-17,NVDA,call,account too small for one contract
+2024-06-24,SMCI,call,account too small for one contract
+2024-06-24,NVDA,call,account too small for one contract
+2024-07-01,NVDA,call,account too small for one contract
+2024-07-01,ARM,call,account too small for one contract
+2024-07-08,SMCI,call,account too small for one contract
+2024-07-08,ARM,call,account too small for one contract
+2024-07-15,SMCI,call,account too small for one contract
+2024-07-22,PLTR,shares,weekly loss stop
+2024-07-22,ASTS,call,weekly loss stop
+2024-07-22,SOUN,call,weekly loss stop
+2024-08-05,NET,call,account too small for one contract
+2024-08-19,NVDA,call,account too small for one contract
+2024-08-26,UPST,call,account too small for one contract
+2024-09-03,UPST,call,account too small for one contract
+2024-10-21,ASTS,call,total premium limit
+2024-11-04,PTON,call,total premium limit
+2024-11-11,RKLB,call,total premium limit
+2024-11-18,IONQ,call,total premium limit
+2024-11-25,IONQ,call,total premium limit
+2024-12-02,IONQ,call,total premium limit
+2025-01-13,TWLO,shares,drawdown limit hit
+2025-01-13,RGTI,call,drawdown limit hit
+2025-01-13,RKLB,call,drawdown limit hit
+2025-01-21,IONQ,shares,drawdown pause
+2025-01-21,RGTI,call,drawdown pause
+2025-01-21,IONQ,call,drawdown pause
+2025-01-27,IONQ,shares,drawdown pause
+2025-01-27,RGTI,call,drawdown pause
+2025-01-27,RKLB,call,drawdown pause
+2025-02-03,IONQ,shares,drawdown pause
+2025-02-03,TWLO,shares,drawdown pause
+2025-02-03,RGTI,call,drawdown pause
+2025-02-03,RKLB,call,drawdown pause
+2025-02-24,BB,shares,weekly loss stop
+2025-02-24,UPST,shares,weekly loss stop
+2025-02-24,NET,shares,weekly loss stop
+2025-02-24,PLTR,call,weekly loss stop
+2025-02-24,AFRM,call,weekly loss stop
+2025-03-03,BB,shares,drawdown limit hit
+2025-03-03,NET,shares,drawdown limit hit
+2025-03-03,SNOW,shares,drawdown limit hit
+2025-03-03,U,shares,drawdown limit hit
+2025-03-03,CRWD,shares,drawdown limit hit
+2025-03-03,BB,call,drawdown limit hit
+2025-03-03,NET,call,drawdown limit hit
+2025-05-19,PLTR,call,account too small for one contract
+2025-05-27,PLTR,call,account too small for one contract
+2025-06-02,PLTR,call,account too small for one contract
+2025-06-09,PLTR,call,account too small for one contract
+2025-06-16,PLTR,call,account too small for one contract
+2025-06-23,PLTR,call,account too small for one contract
+2025-06-30,NET,call,account too small for one contract
+2025-07-14,PLTR,call,account too small for one contract
+2025-09-22,RGTI,call,total premium limit
+2025-11-10,MU,shares,drawdown limit hit
+2025-11-10,QS,call,drawdown limit hit
+2025-11-10,RGTI,call,drawdown limit hit
+2025-11-17,MU,shares,drawdown pause
+2025-11-17,AMD,shares,drawdown pause
+2025-11-17,NVDA,shares,drawdown pause
+2025-11-17,SNOW,shares,drawdown pause
+2025-11-17,FSLY,shares,drawdown pause
+2025-11-17,MU,call,drawdown pause
+2025-11-17,AMD,call,drawdown pause
+2025-11-24,MU,shares,drawdown pause
+2025-11-24,FSLY,shares,drawdown pause
+2025-11-24,TWLO,shares,drawdown pause
+2025-11-24,ISRG,shares,drawdown pause
+2025-11-24,MU,call,drawdown pause
+2025-11-24,FSLY,call,drawdown pause
+2025-12-01,SYM,shares,drawdown pause
+2025-12-01,MU,shares,drawdown pause
+2025-12-01,AVGO,shares,drawdown pause
+2025-12-01,U,shares,drawdown pause
+2025-12-01,FSLY,shares,drawdown pause
+2025-12-01,SYM,call,drawdown pause
+2025-12-01,MU,call,drawdown pause
+2025-12-08,ASTS,call,account too small for one contract
+2025-12-08,MU,call,account too small for one contract
+2025-12-15,MU,call,account too small for one contract
+2025-12-22,MU,call,account too small for one contract
+2025-12-29,MU,call,account too small for one contract
+2026-01-05,MU,call,account too small for one contract
+2026-01-12,MU,call,account too small for one contract
+2026-01-20,MU,call,account too small for one contract
+2026-01-20,ASTS,call,account too small for one contract
+2026-01-26,MU,call,account too small for one contract
+2026-01-26,ASTS,call,account too small for one contract
+2026-02-02,MU,call,account too small for one contract
+2026-02-02,ASTS,call,account too small for one contract
+2026-02-09,MU,call,account too small for one contract
+2026-02-09,ASTS,call,account too small for one contract
+2026-02-17,MU,call,account too small for one contract
+2026-02-23,MU,call,account too small for one contract
+2026-03-02,MU,call,account too small for one contract
+2026-03-16,MU,call,account too small for one contract
+2026-04-13,MU,call,account too small for one contract
+2026-04-20,MU,call,account too small for one contract
+2026-04-27,MU,call,account too small for one contract
+2026-04-27,AMD,call,account too small for one contract
+2026-05-04,MU,call,account too small for one contract
+2026-05-11,MU,call,account too small for one contract
+2026-05-11,RKLB,call,account too small for one contract
+2026-05-18,MU,call,account too small for one contract
+2026-05-18,RKLB,call,account too small for one contract
+2026-05-26,MU,call,account too small for one contract
+2026-05-26,RKLB,call,account too small for one contract
+2026-06-01,MU,call,account too small for one contract
+2026-06-01,RKLB,call,account too small for one contract
+2026-06-08,BB,shares,weekly loss stop
+2026-06-08,MU,call,weekly loss stop
+2026-06-08,ARM,call,weekly loss stop
+2026-06-15,MU,call,account too small for one contract
+2026-06-15,ARM,call,account too small for one contract
+2026-06-22,MU,call,account too small for one contract
+2026-06-22,ARM,call,account too small for one contract
+2026-06-29,MU,call,account too small for one contract
+2026-06-29,ARM,call,account too small for one contract
+2026-07-06,MU,call,account too small for one contract
+2026-07-13,MU,call,account too small for one contract
+2026-07-20,TWLO,shares,weekly loss stop
+2026-07-20,OKTA,shares,weekly loss stop
+2026-07-20,NET,shares,weekly loss stop
+2026-07-20,FSLY,call,weekly loss stop
+2026-07-20,CRWD,call,weekly loss stop
+2026-07-27,AMD,call,account too small for one contract
+2026-08-03,CRWD,call,account too small for one contract
+2026-08-10,CRWD,call,account too small for one contract
+2026-08-17,AMD,call,account too small for one contract
+2026-08-24,NET,shares,weekly loss stop
+2026-08-24,U,call,weekly loss stop
+2026-08-24,MU,call,weekly loss stop
+2026-08-31,CRWD,call,account too small for one contract
+2026-09-08,MU,call,account too small for one contract
+2026-09-08,OKTA,call,account too small for one contract
+2026-09-14,AMD,call,account too small for one contract
+2026-09-14,MU,call,account too small for one contract
+2026-09-21,AMD,call,account too small for one contract
+2026-09-21,MU,call,account too small for one contract
+2026-09-28,AMD,call,account too small for one contract
+2026-09-28,MU,call,account too small for one contract
+2026-10-05,MU,call,account too small for one contract
+2026-10-05,AMD,call,account too small for one contract
+2026-10-12,OKTA,call,account too small for one contract
+2026-10-12,SNOW,call,account too small for one contract
+2026-10-19,DOCU,shares,weekly loss stop
+2026-10-19,SHOP,shares,weekly loss stop
+2026-10-19,PLTR,shares,weekly loss stop
+2026-10-19,AI,shares,weekly loss stop
+2026-10-19,OKTA,call,weekly loss stop
+2026-10-19,DOCU,call,weekly loss stop
+2026-10-26,OKTA,call,account too small for one contract
+2026-10-26,CRWD,call,account too small for one contract
+2026-11-02,TDOC,shares,drawdown limit hit
+2026-11-02,AI,shares,drawdown limit hit
+2026-11-02,OKTA,call,drawdown limit hit
+2026-11-02,CRWD,call,drawdown limit hit

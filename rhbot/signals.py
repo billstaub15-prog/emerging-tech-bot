@@ -70,7 +70,7 @@ def weekly_signal(ind: Indicators, date, prev_date, p: Params) -> WeeklySignal:
     if regime_on:
         for name in ranked[: p.call_candidates]:
             r5 = ind.ret5.loc[date, name]
-            if p.pullback_min <= r5 <= p.pullback_max:
+            if not p.call_require_pullback or p.pullback_min <= r5 <= p.pullback_max:
                 calls.append(name)
 
     puts = []

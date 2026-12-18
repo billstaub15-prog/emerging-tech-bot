@@ -104,7 +104,8 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
             pending = None
             # Core exits
             for name in list(stocks):
-                if name not in sig.core_keep or name in sig.below_trend:
+                if (name not in sig.core_keep or name in sig.below_trend
+                        or (p.regime_exit and not sig.regime_on)):
                     s = stocks.pop(name)
                     px = opens.at[d, name] * (1 - p.stock_slippage)
                     cash += s.shares * px
@@ -119,8 +120,8 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
                 blocked.append(dict(date=d, name=name, leg=leg, reason=reason))
 
             entries = ([("shares", n) for n in sig.core_buy if n not in stocks]
-                       + [("call", n) for n in sig.call_entries]
-                       + [("put", n) for n in sig.put_entries])
+                       + ([("call", n) for n in sig.call_entries] if p.enable_calls else [])
+                       + ([("put", n) for n in sig.put_entries] if p.enable_puts else []))
             for leg, name in entries:
                 if not allowed:
                     block(name, leg, why)
@@ -130,7 +131,12 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
                     continue
                 spot = opens.at[d, name]
                 if leg == "shares":
-                    value = equity * min(p.core_max_alloc / p.core_top_n, p.max_single_position)
+                    weight = min(p.core_max_alloc / p.core_top_n, p.max_single_position)
+                    if p.sizing == "inverse_vol":
+                        rv = ind.realized_vol.at[prev_close_date, name]
+                        if np.isfinite(rv) and rv > 0:
+                            weight = min(weight, p.base_weight * p.ref_vol / rv)
+                    value = equity * weight
                     ok, reason = check_stock_buy(acct, name, value, p)
                     if not ok:
                         block(name, leg, reason)
@@ -142,7 +148,8 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
                     if any(o.name == name and o.kind == leg for o in options):
                         continue
                     vol = iv(name, prev_close_date)
-                    t = p.option_dte / 365.0
+                    dte_days = p.call_dte if leg == "call" else p.option_dte
+                    t = dte_days / 365.0
                     delta = p.call_delta if leg == "call" else p.put_delta
                     strike = strike_for_delta(spot, t, vol, p.risk_free, delta, leg)
                     mid = bs_price(spot, strike, t, vol, p.risk_free, leg)
@@ -157,7 +164,7 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
                     if not ok:
                         block(name, leg, reason)
                         continue
-                    options.append(OptionPos(name, leg, strike, d + pd.Timedelta(days=p.option_dte), n, mid, cost, d))
+                    options.append(OptionPos(name, leg, strike, d + pd.Timedelta(days=dte_days), n, mid, cost, d))
                     cash -= cost
                     acct.premium_held += cost
                 acct.cash = cash
@@ -178,7 +185,7 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
                 o.reason_to_exit = "take profit"
             elif change <= p.stop_loss:
                 o.reason_to_exit = "stop loss"
-            elif dte <= p.exit_dte:
+            elif dte <= (p.call_exit_dte if o.kind == "call" else p.exit_dte):
                 o.reason_to_exit = "time exit"
 
         # ---- 3. Weekly signal at the week's last close --------------------------------
@@ -192,6 +199,12 @@ def run_backtest(prices, p: Params = None, start="2018-01-01", end=None, regime_
             if not allowed and why == "drawdown limit hit":
                 paused = p.pause_weeks
             sig = weekly_signal(ind, d, prev_signal_date, p)
+            if p.call_exit_on_rule:
+                for o in options:
+                    if o.kind == "call" and not o.reason_to_exit and (
+                            o.name not in sig.core_keep or o.name in sig.below_trend
+                            or (p.regime_exit and not sig.regime_on)):
+                        o.reason_to_exit = "rule exit"
             pending = (sig, allowed, why)
             last_week_equity = equity
             prev_signal_date = d
