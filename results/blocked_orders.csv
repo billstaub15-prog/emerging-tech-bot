@@ -1,0 +1,375 @@
+date,name,leg,reason
+2018-02-05,ISRG,call,account too small for one contract
+2018-03-26,SHOP,call,weekly loss stop
+2018-05-21,MU,shares,minimum cash
+2018-06-04,ISRG,shares,minimum cash
+2018-06-04,MU,call,account too small for one contract
+2018-06-11,ISRG,shares,minimum cash
+2018-06-18,ISRG,shares,minimum cash
+2018-06-25,ISRG,shares,minimum cash
+2018-07-02,ISRG,shares,weekly loss stop
+2018-07-02,TSLA,shares,weekly loss stop
+2018-07-02,AMD,call,weekly loss stop
+2018-09-17,SHOP,shares,minimum cash
+2018-09-24,SMCI,shares,minimum cash
+2018-09-24,SHOP,shares,minimum cash
+2018-09-24,AMD,call,account too small for one contract
+2018-10-01,SHOP,shares,minimum cash
+2018-10-01,SMCI,shares,minimum cash
+2018-12-10,ISRG,put,account too small for one contract
+2018-12-17,SHOP,put,account too small for one contract
+2019-01-07,AVGO,put,drawdown limit hit
+2019-01-22,TSLA,put,drawdown pause
+2019-06-17,AMD,call,account too small for one contract
+2019-07-01,AVGO,shares,minimum cash
+2019-07-08,TSM,shares,minimum cash
+2019-07-15,AVGO,shares,minimum cash
+2019-07-22,AVGO,shares,minimum cash
+2019-07-29,AVGO,shares,minimum cash
+2019-08-19,SHOP,call,account too small for one contract
+2019-10-28,MU,shares,minimum cash
+2019-11-04,MU,shares,minimum cash
+2019-11-11,MU,shares,minimum cash
+2019-11-18,MU,shares,minimum cash
+2019-12-02,MU,shares,minimum cash
+2019-12-09,MU,shares,minimum cash
+2019-12-16,MU,shares,minimum cash
+2019-12-23,MU,shares,minimum cash
+2019-12-30,MU,shares,minimum cash
+2020-01-06,MU,shares,minimum cash
+2020-01-21,SHOP,shares,minimum cash
+2020-01-27,SHOP,shares,minimum cash
+2020-02-03,AMD,call,minimum cash
+2020-03-02,CRWD,shares,drawdown limit hit
+2020-03-16,SHOP,put,drawdown pause
+2020-03-16,TSLA,put,drawdown pause
+2020-04-20,SHOP,shares,minimum cash
+2020-04-27,SHOP,shares,minimum cash
+2020-04-27,TSLA,call,account too small for one contract
+2020-05-04,TSLA,call,account too small for one contract
+2020-05-04,SHOP,call,account too small for one contract
+2020-06-01,SHOP,call,account too small for one contract
+2020-06-08,SHOP,call,account too small for one contract
+2020-06-29,TSLA,call,account too small for one contract
+2020-07-27,TSLA,call,account too small for one contract
+2020-08-24,CRWD,shares,minimum cash
+2020-08-31,CRWD,shares,minimum cash
+2020-09-08,CRWD,shares,weekly loss stop
+2020-09-08,TSM,shares,weekly loss stop
+2020-09-08,TSLA,call,weekly loss stop
+2020-09-14,CRWD,shares,weekly loss stop
+2020-09-14,AVGO,shares,weekly loss stop
+2020-09-21,TSM,shares,minimum cash
+2020-09-28,NET,shares,minimum cash
+2020-09-28,TSM,shares,minimum cash
+2020-09-28,TSLA,call,account too small for one contract
+2020-10-05,SHOP,shares,minimum cash
+2020-10-05,AMD,shares,minimum cash
+2020-10-12,SHOP,shares,minimum cash
+2020-10-12,NET,shares,minimum cash
+2020-10-19,NET,shares,minimum cash
+2020-10-19,SHOP,shares,minimum cash
+2020-10-26,NET,shares,minimum cash
+2020-10-26,TSM,shares,minimum cash
+2020-10-26,TSLA,call,account too small for one contract
+2020-10-26,NET,call,account too small for one contract
+2020-11-02,NET,call,account too small for one contract
+2020-11-23,CRWD,shares,minimum cash
+2020-11-30,CRWD,shares,minimum cash
+2021-01-04,NET,call,account too small for one contract
+2021-01-19,TSLA,call,account too small for one contract
+2021-02-01,TSLA,call,account too small for one contract
+2021-02-08,NET,shares,minimum cash
+2021-02-16,NET,shares,minimum cash
+2021-02-16,ASTS,shares,minimum cash
+2021-02-16,TSLA,call,account too small for one contract
+2021-02-22,NET,shares,minimum cash
+2021-02-22,ASTS,shares,minimum cash
+2021-03-01,SMCI,shares,weekly loss stop
+2021-03-01,SHOP,shares,weekly loss stop
+2021-03-01,TSM,call,weekly loss stop
+2021-04-19,CRWD,shares,minimum cash
+2021-05-17,NVDA,call,drawdown limit hit
+2021-05-24,CRWD,shares,drawdown pause
+2021-05-24,SHOP,shares,drawdown pause
+2021-05-24,NET,shares,drawdown pause
+2021-05-24,SNOW,shares,drawdown pause
+2021-06-01,CRWD,shares,drawdown pause
+2021-06-01,AVGO,shares,drawdown pause
+2021-06-01,SHOP,shares,drawdown pause
+2021-06-01,TSM,shares,drawdown pause
+2021-06-07,CRWD,shares,drawdown pause
+2021-06-07,TSM,shares,drawdown pause
+2021-06-07,AVGO,shares,drawdown pause
+2021-06-07,NET,shares,drawdown pause
+2021-06-07,CRWD,call,drawdown pause
+2021-06-28,TSM,shares,minimum cash
+2021-07-06,TSM,shares,minimum cash
+2021-08-02,AMD,shares,minimum cash
+2021-08-09,AMD,shares,minimum cash
+2021-08-30,SHOP,shares,minimum cash
+2021-09-07,SHOP,shares,minimum cash
+2021-09-13,RKLB,shares,minimum cash
+2021-09-20,RKLB,shares,minimum cash
+2021-10-04,SNOW,call,account too small for one contract
+2021-10-18,AMD,shares,minimum cash
+2021-10-18,CRWD,shares,minimum cash
+2021-10-25,AMD,shares,minimum cash
+2021-10-25,CRWD,shares,minimum cash
+2021-11-08,IONQ,shares,minimum cash
+2021-11-15,IONQ,shares,minimum cash
+2021-11-22,IONQ,shares,minimum cash
+2021-11-29,IONQ,shares,minimum cash
+2021-11-29,NET,call,account too small for one contract
+2021-12-06,IONQ,shares,weekly loss stop
+2021-12-06,AMD,call,weekly loss stop
+2021-12-13,AMD,call,account too small for one contract
+2021-12-20,AVGO,shares,weekly loss stop
+2021-12-20,SMCI,shares,weekly loss stop
+2021-12-20,MU,shares,weekly loss stop
+2022-01-10,TSM,shares,drawdown limit hit
+2022-01-10,AVGO,call,drawdown limit hit
+2022-01-18,TSM,shares,drawdown pause
+2022-01-24,MU,put,drawdown pause
+2022-03-07,MU,put,account too small for one contract
+2022-04-04,AMD,put,account too small for one contract
+2022-05-02,TSLA,put,account too small for one contract
+2022-06-06,MU,put,account too small for one contract
+2022-08-29,MU,put,account too small for one contract
+2022-09-06,AMD,put,account too small for one contract
+2022-09-19,NET,put,account too small for one contract
+2022-09-26,TSLA,put,account too small for one contract
+2022-10-17,SNOW,put,account too small for one contract
+2022-10-31,SNOW,put,account too small for one contract
+2022-12-05,MU,put,account too small for one contract
+2022-12-19,AMD,put,account too small for one contract
+2023-02-06,TSM,shares,minimum cash
+2023-03-06,AVGO,shares,minimum cash
+2023-03-13,NET,put,weekly loss stop
+2023-03-13,RKLB,put,weekly loss stop
+2023-03-13,SHOP,put,weekly loss stop
+2023-03-13,TSM,put,weekly loss stop
+2023-04-17,SHOP,shares,minimum cash
+2023-04-24,SHOP,shares,minimum cash
+2023-05-01,SHOP,shares,minimum cash
+2023-05-08,SHOP,shares,minimum cash
+2023-05-15,SHOP,shares,minimum cash
+2023-05-22,SHOP,shares,minimum cash
+2023-05-30,SOUN,shares,minimum cash
+2023-05-30,PLTR,shares,minimum cash
+2023-06-05,SOUN,shares,minimum cash
+2023-06-05,PLTR,shares,minimum cash
+2023-06-12,SOUN,shares,minimum cash
+2023-06-12,PLTR,shares,minimum cash
+2023-06-20,SOUN,shares,minimum cash
+2023-06-20,PLTR,shares,minimum cash
+2023-06-26,SOUN,shares,minimum cash
+2023-06-26,PLTR,shares,minimum cash
+2023-07-03,SOUN,shares,minimum cash
+2023-07-03,PLTR,shares,minimum cash
+2023-07-10,SOUN,shares,minimum cash
+2023-07-10,TSLA,shares,minimum cash
+2023-07-17,PLTR,shares,minimum cash
+2023-07-24,TSLA,shares,minimum cash
+2023-07-31,RGTI,shares,minimum cash
+2023-08-07,RGTI,shares,minimum cash
+2023-08-14,RGTI,shares,drawdown limit hit
+2023-08-14,RKLB,shares,drawdown limit hit
+2023-08-21,RGTI,shares,drawdown pause
+2023-08-28,IONQ,shares,drawdown pause
+2023-08-28,NVDA,shares,drawdown pause
+2023-09-05,IONQ,shares,drawdown pause
+2023-09-05,SMCI,shares,drawdown pause
+2023-09-05,NVDA,shares,drawdown pause
+2023-09-05,SHOP,shares,drawdown pause
+2023-09-05,CRWD,shares,drawdown pause
+2023-10-16,AVGO,shares,minimum cash
+2023-10-23,AVGO,shares,weekly loss stop
+2023-10-23,TSM,shares,weekly loss stop
+2023-10-23,PLTR,call,weekly loss stop
+2023-10-23,AVGO,call,weekly loss stop
+2023-11-13,SMCI,shares,minimum cash
+2023-11-20,SMCI,shares,minimum cash
+2023-11-27,SMCI,shares,minimum cash
+2023-12-04,IONQ,shares,minimum cash
+2023-12-04,SHOP,shares,minimum cash
+2023-12-26,MU,shares,minimum cash
+2024-01-02,AMD,shares,minimum cash
+2024-01-16,NVDA,shares,minimum cash
+2024-01-22,SMCI,shares,minimum cash
+2024-01-29,SMCI,shares,minimum cash
+2024-01-29,NVDA,shares,minimum cash
+2024-02-05,NVDA,shares,minimum cash
+2024-02-05,SHOP,shares,minimum cash
+2024-02-12,NVDA,shares,minimum cash
+2024-02-12,SHOP,shares,minimum cash
+2024-02-20,PLTR,shares,minimum cash
+2024-02-26,NVDA,shares,minimum cash
+2024-03-04,NVDA,shares,minimum cash
+2024-03-11,NVDA,shares,minimum cash
+2024-03-18,ARM,shares,minimum cash
+2024-03-18,NVDA,shares,minimum cash
+2024-03-18,SMCI,call,account too small for one contract
+2024-03-25,ARM,shares,weekly loss stop
+2024-03-25,NVDA,shares,weekly loss stop
+2024-04-01,NVDA,shares,minimum cash
+2024-04-08,NVDA,shares,drawdown limit hit
+2024-04-08,MU,shares,drawdown limit hit
+2024-04-08,SMCI,call,drawdown limit hit
+2024-04-15,NVDA,shares,drawdown pause
+2024-04-15,MU,shares,drawdown pause
+2024-04-15,TSM,shares,drawdown pause
+2024-04-15,AVGO,shares,drawdown pause
+2024-04-22,MU,shares,drawdown pause
+2024-04-29,NVDA,shares,drawdown pause
+2024-04-29,MU,shares,drawdown pause
+2024-04-29,AVGO,shares,drawdown pause
+2024-04-29,TSM,shares,drawdown pause
+2024-06-03,ASTS,shares,minimum cash
+2024-06-17,SMCI,shares,minimum cash
+2024-06-24,SMCI,shares,minimum cash
+2024-07-08,SMCI,shares,minimum cash
+2024-07-15,SOUN,shares,minimum cash
+2024-07-15,SMCI,shares,minimum cash
+2024-07-22,SOUN,shares,weekly loss stop
+2024-07-22,PLTR,shares,weekly loss stop
+2024-08-05,NET,shares,weekly loss stop
+2024-08-12,SHOP,shares,minimum cash
+2024-08-19,NVDA,shares,minimum cash
+2024-08-19,TSM,shares,minimum cash
+2024-08-26,NVDA,shares,minimum cash
+2024-08-26,TSM,shares,minimum cash
+2024-09-03,TSM,shares,weekly loss stop
+2024-09-03,AVGO,shares,weekly loss stop
+2024-09-09,SHOP,shares,drawdown limit hit
+2024-09-09,RKLB,call,drawdown limit hit
+2024-09-16,TSLA,shares,drawdown pause
+2024-09-16,NVDA,shares,drawdown pause
+2024-09-23,TSLA,shares,drawdown pause
+2024-09-23,AVGO,shares,drawdown pause
+2024-09-30,TSLA,shares,drawdown pause
+2024-09-30,NVDA,shares,drawdown pause
+2024-09-30,ASTS,call,drawdown pause
+2024-10-21,IONQ,shares,minimum cash
+2024-10-28,TSLA,shares,minimum cash
+2024-11-04,ARM,shares,minimum cash
+2024-11-18,SHOP,shares,minimum cash
+2024-11-25,SHOP,shares,minimum cash
+2024-12-02,RGTI,shares,minimum cash
+2024-12-02,SHOP,shares,minimum cash
+2024-12-09,RGTI,shares,minimum cash
+2024-12-09,SOUN,shares,minimum cash
+2024-12-16,RGTI,shares,minimum cash
+2024-12-16,SOUN,shares,minimum cash
+2024-12-23,RGTI,shares,minimum cash
+2024-12-23,SOUN,shares,minimum cash
+2024-12-30,RGTI,shares,minimum cash
+2024-12-30,SOUN,shares,minimum cash
+2025-01-06,RGTI,shares,minimum cash
+2025-01-06,SOUN,shares,minimum cash
+2025-01-13,RGTI,shares,weekly loss stop
+2025-01-13,SOUN,shares,weekly loss stop
+2025-01-21,IONQ,shares,minimum cash
+2025-01-21,SOUN,shares,minimum cash
+2025-01-27,IONQ,shares,minimum cash
+2025-01-27,SOUN,shares,minimum cash
+2025-02-03,IONQ,shares,minimum cash
+2025-02-03,SHOP,shares,minimum cash
+2025-02-10,IONQ,shares,minimum cash
+2025-02-10,NET,shares,minimum cash
+2025-02-18,NET,shares,minimum cash
+2025-02-18,SHOP,shares,minimum cash
+2025-02-24,NET,shares,weekly loss stop
+2025-02-24,SHOP,shares,weekly loss stop
+2025-02-24,CRWD,shares,weekly loss stop
+2025-02-24,SNOW,shares,weekly loss stop
+2025-03-03,NET,shares,drawdown limit hit
+2025-03-03,SNOW,shares,drawdown limit hit
+2025-03-03,CRWD,shares,drawdown limit hit
+2025-03-03,ASTS,shares,drawdown limit hit
+2025-03-03,SMCI,shares,drawdown limit hit
+2025-03-03,NET,call,drawdown limit hit
+2025-03-10,CRWD,put,drawdown pause
+2025-03-10,NET,put,drawdown pause
+2025-03-10,SNOW,put,drawdown pause
+2025-03-24,MU,put,drawdown pause
+2025-05-27,SNOW,shares,minimum cash
+2025-07-21,RKLB,shares,minimum cash
+2025-08-04,RKLB,shares,minimum cash
+2025-08-11,AMD,shares,minimum cash
+2025-08-25,RGTI,shares,weekly loss stop
+2025-08-25,AVGO,shares,weekly loss stop
+2025-09-08,AVGO,shares,drawdown limit hit
+2025-09-08,NET,shares,drawdown limit hit
+2025-09-08,SOUN,shares,drawdown limit hit
+2025-09-08,RKLB,call,drawdown limit hit
+2025-09-15,IONQ,shares,drawdown pause
+2025-09-15,PLTR,shares,drawdown pause
+2025-09-15,NET,shares,drawdown pause
+2025-09-22,IONQ,shares,drawdown pause
+2025-09-22,PLTR,shares,drawdown pause
+2025-09-22,NET,shares,drawdown pause
+2025-09-29,IONQ,shares,drawdown pause
+2025-09-29,PLTR,shares,drawdown pause
+2025-09-29,AVGO,shares,drawdown pause
+2025-09-29,ASTS,shares,drawdown pause
+2025-09-29,IONQ,call,drawdown pause
+2025-10-20,MU,shares,minimum cash
+2025-10-27,MU,shares,drawdown limit hit
+2025-11-03,MU,shares,drawdown pause
+2025-11-10,MU,shares,drawdown pause
+2025-11-10,AMD,shares,drawdown pause
+2025-11-17,MU,shares,drawdown pause
+2025-11-17,AMD,shares,drawdown pause
+2025-11-17,NVDA,shares,drawdown pause
+2025-11-17,SNOW,shares,drawdown pause
+2025-11-17,CRWD,shares,drawdown pause
+2025-12-08,TSLA,shares,minimum cash
+2025-12-22,PLTR,shares,minimum cash
+2026-01-12,TSLA,shares,minimum cash
+2026-01-26,TSLA,shares,minimum cash
+2026-02-09,MU,call,account too small for one contract
+2026-03-02,MU,call,account too small for one contract
+2026-03-09,NET,shares,drawdown limit hit
+2026-03-09,SMCI,call,drawdown limit hit
+2026-03-16,MU,shares,drawdown pause
+2026-03-16,CRWD,shares,drawdown pause
+2026-03-16,NET,shares,drawdown pause
+2026-03-23,CRWD,put,drawdown pause
+2026-03-30,MU,put,drawdown pause
+2026-04-27,ARM,shares,minimum cash
+2026-05-04,ARM,shares,minimum cash
+2026-05-11,ARM,shares,minimum cash
+2026-05-18,ARM,shares,minimum cash
+2026-05-26,ASTS,shares,minimum cash
+2026-06-01,ASTS,shares,minimum cash
+2026-06-08,ASTS,shares,weekly loss stop
+2026-06-29,CRWD,shares,weekly loss stop
+2026-07-06,CRWD,shares,minimum cash
+2026-07-13,CRWD,shares,minimum cash
+2026-07-20,CRWD,shares,drawdown limit hit
+2026-07-20,NET,shares,drawdown limit hit
+2026-07-20,SNOW,shares,drawdown limit hit
+2026-07-20,SHOP,shares,drawdown limit hit
+2026-07-27,AMD,shares,drawdown pause
+2026-07-27,CRWD,shares,drawdown pause
+2026-07-27,NET,shares,drawdown pause
+2026-07-27,SNOW,shares,drawdown pause
+2026-07-27,SHOP,shares,drawdown pause
+2026-08-03,CRWD,shares,drawdown pause
+2026-08-03,NET,shares,drawdown pause
+2026-08-03,SNOW,shares,drawdown pause
+2026-08-03,SHOP,shares,drawdown pause
+2026-08-10,CRWD,shares,drawdown pause
+2026-08-10,SNOW,shares,drawdown pause
+2026-08-10,NET,shares,drawdown pause
+2026-08-10,AVGO,shares,drawdown pause
+2026-08-10,SHOP,shares,drawdown pause
+2026-09-08,TSM,shares,minimum cash
+2026-10-19,SHOP,shares,weekly loss stop
+2026-10-19,PLTR,shares,weekly loss stop
+2026-11-09,CRWD,put,drawdown limit hit
+2026-11-23,AVGO,put,drawdown pause
+2026-11-23,ISRG,put,drawdown pause
+2026-11-23,TSLA,put,drawdown pause
+2026-12-14,NET,put,account too small for one contract
