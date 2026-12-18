@@ -55,8 +55,10 @@ def check_weights(w: pd.Series, p: AnchoredParams, allowed, regime_ticker="QQQ")
         raise SafetyError("sleeve above its allocation")
 
 
-def plan_orders(equity, positions: dict, targets: pd.Series, min_trade=25.0, min_trade_pct=0.01):
-    """positions: symbol -> market value. Sells first, then buys."""
+def plan_orders(equity, positions: dict, targets: pd.Series, min_trade=5.0, min_trade_pct=0.02):
+    """positions: symbol -> market value. Sells first, then buys.
+
+    Skips trades smaller than max(min_trade, 2% of the account). Robinhood fractional orders start at $1."""
     threshold = max(min_trade, equity * min_trade_pct)
     sells, buys = [], []
     for sym, mv in positions.items():
