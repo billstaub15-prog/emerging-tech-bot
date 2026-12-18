@@ -4,3 +4,4 @@ data_cache/
 .env
 *.key
 data_cache_live/
+data_cache_sectors/
