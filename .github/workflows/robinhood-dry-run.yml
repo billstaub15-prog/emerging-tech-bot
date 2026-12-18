@@ -1,0 +1,26 @@
+name: Weekly Robinhood dry run
+
+on:
+  schedule:
+    - cron: "15 13 * * 1"   # Mondays 13:15 UTC = 8:15 AM ET (9:15 in summer), before the open
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Propose trades (places nothing)
+        run: python propose_orders.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: proposal-${{ github.run_id }}
+          path: proposal.md

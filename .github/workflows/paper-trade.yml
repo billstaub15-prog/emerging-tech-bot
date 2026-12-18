@@ -1,8 +1,6 @@
-name: Weekly paper trade
+name: Alpaca paper trade (manual, optional)
 
 on:
-  schedule:
-    - cron: "15 13 * * 1"   # Mondays 13:15 UTC = 8:15 AM ET (9:15 in summer), before the open
   workflow_dispatch:
     inputs:
       execute:
@@ -28,7 +26,7 @@ jobs:
           ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
           ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.execute }}" = "true" ]; then
+          if [ "${{ inputs.execute }}" = "true" ]; then
             python paper_trade.py --execute | tee run.json
           else
             python paper_trade.py | tee run.json

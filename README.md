@@ -30,7 +30,13 @@ python run_backtest.py          # downloads daily prices with yfinance, caches t
 - Earnings dates are not modeled; live trading will close options before earnings.
 - Option exits are checked at each close and filled the next open.
 
-## Paper trading (QQQ-anchored, no options)
+## Robinhood dry run (weekly, places nothing)
+
+Every Monday before the open, the "Weekly Robinhood dry run" workflow runs `propose_orders.py` and shows the
+trades it would place on the run page (Actions tab > latest run > Summary). Keep `robinhood_account.json` in step
+with the agentic account: account size and dollars held per symbol. No logins or account numbers go in it.
+
+## Alpaca paper trading (optional, manual only)
 
 `paper_trade.py` rebalances an **Alpaca paper account** weekly to the revision 3 targets. The broker URL is
 hard-coded to Alpaca's paper endpoint, so it cannot place real trades.

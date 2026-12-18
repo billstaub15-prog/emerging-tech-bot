@@ -57,3 +57,11 @@ def test_rebalance_stale_data_refused():
     with pytest.raises(SafetyError):
         rebalance(prices, AnchoredParams(), allowed=list(prices["close"].columns), broker=FakeBroker(),
                   today=prices["close"].index[-1] + pd.Timedelta(days=30), log=lambda *_: None)
+
+
+def test_proposal_markdown_lists_trades():
+    from propose_orders import to_markdown
+    t = pd.Series({"QQQ": 0.75, "AAA": 0.10})
+    orders = plan_orders(10_000, {"OLD": 500}, t)
+    md = to_markdown("2026-12-18", 10_000, True, t, pd.Series({"QQQ": 600.0, "AAA": 50.0}), orders)
+    assert "Dry run" in md and "SELL OLD: entire position" in md and "BUY QQQ: $7,500.00" in md
