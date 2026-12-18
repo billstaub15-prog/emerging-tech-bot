@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+yfinance>=0.2.50
+tabulate>=0.9
+pytest>=8.0
