@@ -15,7 +15,9 @@ import pandas as pd
 
 from paper_trade import PARAMS
 from rhbot.config import REGIME_TICKER, WIDE_UNIVERSE
-from rhbot.data import load_prices
+from rhbot.data import CACHE, load_prices
+
+LIVE_CACHE = CACHE.parent / "data_cache_live"  # keep the backtest cache intact
 from rhbot.paper import check_weights, latest_targets, plan_orders
 
 
@@ -44,7 +46,7 @@ def main(account_file):
     equity = float(acct["account_size"])
     positions = {k: float(v) for k, v in acct.get("holdings_dollars", {}).items()}
     symbols = WIDE_UNIVERSE + [REGIME_TICKER]
-    prices = load_prices(symbols, start="2024-01-01", refresh=True)
+    prices = load_prices(symbols, start="2024-01-01", refresh=True, cache_dir=LIVE_CACHE)
     signal_date, w = latest_targets(prices, PARAMS)
     check_weights(w, PARAMS, symbols)
     q = prices["close"][REGIME_TICKER].dropna()

@@ -3,3 +3,4 @@ __pycache__/
 data_cache/
 .env
 *.key
+data_cache_live/
